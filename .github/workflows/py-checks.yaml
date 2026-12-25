@@ -13,8 +13,8 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: ['3.11', '3.12', '3.13']
-        poetry-version: ['1.8.4', '2.1.3']
+        python-version: ['3.11', '3.12', '3.13', '3.14']
+        poetry-version: ['2.5.3']
     steps:
       - uses: actions/checkout@v2
 
